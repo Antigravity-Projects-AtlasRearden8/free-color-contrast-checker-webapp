@@ -1,0 +1,6 @@
+Problem: Indie authors, teachers, and small-business owners pick brand or flyer colors—like light slate `#94a3b8` text on a `#ffffff` white background—that look fine on a bright laptop screen but are unreadable on phones, projectors, or printed handouts, and they don't know what "WCAG 4.5:1 AA" actually means.
+Who: Beginner web builders, indie authors, educators, and small-business owners creating flyers, slides, or simple websites.
+Today: They either eyeball colors and ship hard-to-read text, or they search for an online contrast checker, get hit with dry "AA/AAA 14pt bold" jargon, and still don't know how much darker to make their color.
+Alternatives: (1) WebAIM Contrast Checker — requires internet and gives bare Pass/Fail badges without plain-English explanations or one-click color fixes. (2) Coolors Contrast Checker — requires internet, includes upsells/ads, and lacks beginner-friendly guidance on what to change.
+Why this wins: Runs 100% offline in any browser with zero dependencies, explains the contrast score in warm plain English, previews real UI elements (body text, headings, buttons), and offers one-click "Nudge to Pass AA" color suggestions that preserve the chosen hue.
+VERDICT: BUILD
